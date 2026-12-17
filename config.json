@@ -1,0 +1,19 @@
+{
+  "lives": 3,
+  "daily_reward": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35
+  ],
+  "daily_lock": 86400,
+  "continue_price": 25,
+  "color_price": 15,
+  "run_gold_per_round": 2,
+  "tips": true,
+  "ads": false,
+  "min_build": 0,
+  "update_message": "A new version of Zipgap is out. Update it on Google Play."
+}
